@@ -17,7 +17,7 @@ Steven runs a cabinet shop and wants a tool that drafts a professional, branded 
 - Strict multi-tenancy and subscription plans with usage allotments
 
 ## Status
-M0 Foundation is in progress: bounded-context skeleton, provider interfaces, tenancy model and docs.
+As of 4 December 2026, work has moved past the M0 foundation. The private source now includes tenancy, CRM-lite, bids with versioned saves, usage and billing foundations, and an early bid agent. Branded PDFs, diagrams, plan-allotment enforcement, and later roadmap items (renders, mobile apps, e-signature) were still ahead or in progress. This showcase does not include source code.
 
 ## Architecture
 ```mermaid
